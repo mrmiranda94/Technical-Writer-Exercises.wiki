@@ -1,4 +1,9 @@
-# Heading 1
+# Table Of Contents
+1. [Types Of Tools](#Types-Of-Tools)
+2. [Photos](#example-photo)
+3. [Email](#contact-us)
+
+# Types Of Tools
 
 |Item|Description|
  ---|---
@@ -6,9 +11,11 @@
 |Hammer|Heavy metal hand tool|
 |Screw|Machine made material used to hold objects together|
 
-## Heading 2
+## Example Photo
 
-### Heading 3
+![Milwaukee drill](https://www.milwaukeetool.com/--/web-images/sc/7bda3b26030e4294bc714e81f1ebdf15?hash=cdedd1c73586910ce1346e150b703c4d&lang=en&w=520&h=520)
+
+### Contact Us
 
 Welcome to the Writing-Exercise-1 wiki!
 
