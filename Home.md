@@ -1,7 +1,8 @@
 # Table Of Contents
 1. [Types Of Tools](#Types-Of-Tools)
 2. [Photos](#example-photo)
-3. [Email](#contact-us)
+3. [Example Video](#example-video)
+4. [Email](#contact-us)
 
 # Types Of Tools
 
@@ -11,21 +12,25 @@
 |Hammer|Heavy metal hand tool|
 |Screw|Machine made material used to hold objects together|
 
-## Example Photo
+# Example Photo
 
 ![Milwaukee drill](https://www.milwaukeetool.com/--/web-images/sc/7bda3b26030e4294bc714e81f1ebdf15?hash=cdedd1c73586910ce1346e150b703c4d&lang=en&w=520&h=520)
 
-### Example Video
-
+# Example Video
 <div align="left">
-             <a href="https://www.youtube.com/watch?v=jqsSyx5gZo0">
-                         <img src="https://img.youtube.com/vi/jqsSyx5gZo0/o.jpg"style="width:100%;">
-             </a>
+        <a href="https://www.youtube.com/watch?v=trTQaGYxmFA">
+                <img src="https://img.youtube.com/vi/trTQaGYxmFA/o.jpg" style="width:100%;">
+        </a>
 </div>
 
-
-#### Contact Us
+# Contact Us
 
 Welcome to the Writing-Exercise-1 wiki!
 
-[testthis94@hotmail.com](mailto:testthis94@hotmail.com)
+[testthis94@hotmail.invalid](mailto:testthis94@hotmail.invalid)
+
+
+# Test Header
+#### Test Subheader
+1. this is a test
+2. this is also a test
