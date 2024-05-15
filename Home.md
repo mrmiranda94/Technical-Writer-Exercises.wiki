@@ -5,4 +5,4 @@ _Here you will find samples of documentation which target various audiences._
 
 
 ## Table Of Contents
-1. [Apple Calendar Quick Start Guide](#Apple-Calendar:-A-Quick-Start-Guide)
+1. [Apple Calendar Quick Start Guide](https://github.com/mrmiranda94/Technical-Writer-Exercises/wiki/Apple-Calendar:-A-Quick-Start-Guide)
