@@ -17,11 +17,6 @@
 ![Milwaukee drill](https://www.milwaukeetool.com/--/web-images/sc/7bda3b26030e4294bc714e81f1ebdf15?hash=cdedd1c73586910ce1346e150b703c4d&lang=en&w=520&h=520)
 
 # Example Video
-<div align="left">
-        <a href="https://www.youtube.com/watch?v=trTQaGYxmFA">
-                <img src="https://img.youtube.com/vi/trTQaGYxmFA/o.jpg" style="width:100%;">
-        </a>
-</div>
 
 # Contact Us
 
