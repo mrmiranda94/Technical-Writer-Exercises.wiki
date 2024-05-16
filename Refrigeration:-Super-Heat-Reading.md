@@ -1,3 +1,3 @@
-- [x] Write the press release
-- [ ] Update the website
-- [ ] Contact the media
+- [x] Take a break
+- [ ] Deep dive
+- [ ] Need to bring it back
